@@ -44,6 +44,58 @@ div[data-testid="stChatMessage"]{background:#131d33c9;border:1px solid var(--lin
 @keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
 @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
 @media(max-width:700px){.block-container{padding:1rem .7rem}.hero{padding:1.4rem;border-radius:17px}.metric{min-height:82px;padding:.75rem}.metric-value{font-size:1.35rem}}
+
+/* =========================================
+   CHAT TEXT VISIBILITY FIX
+   ========================================= */
+
+/* User questions and AI answers */
+[data-testid="stChatMessage"] [data-testid="stMarkdownContainer"],
+[data-testid="stChatMessage"] [data-testid="stMarkdownContainer"] p,
+[data-testid="stChatMessage"] [data-testid="stMarkdownContainer"] li,
+[data-testid="stChatMessage"] [data-testid="stMarkdownContainer"] strong,
+[data-testid="stChatMessage"] [data-testid="stMarkdownContainer"] h1,
+[data-testid="stChatMessage"] [data-testid="stMarkdownContainer"] h2,
+[data-testid="stChatMessage"] [data-testid="stMarkdownContainer"] h3 {
+    color: #FFFFFF !important;
+    opacity: 1 !important;
+}
+
+/* Chat message backgrounds */
+[data-testid="stChatMessage"] {
+    background-color: #17243B !important;
+    border: 1px solid #52658A !important;
+    border-radius: 16px !important;
+}
+
+/* Chat input text */
+[data-testid="stChatInput"] textarea {
+    color: #FFFFFF !important;
+    -webkit-text-fill-color: #FFFFFF !important;
+}
+
+/* Chat input placeholder */
+[data-testid="stChatInput"] textarea::placeholder {
+    color: #B9C5DD !important;
+    -webkit-text-fill-color: #B9C5DD !important;
+    opacity: 1 !important;
+}
+
+/* Retrieved sources */
+.stExpander,
+.stExpander summary,
+.stExpander summary p {
+    color: #FFFFFF !important;
+}
+
+.source-meta {
+    color: #55E6DC !important;
+}
+
+.source-body {
+    color: #F4F7FF !important;
+}
+
 </style>
 '''
 st.markdown(CSS, unsafe_allow_html=True)
